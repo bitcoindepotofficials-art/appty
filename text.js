@@ -1,5 +1,5 @@
-window.defaultNumber = '+1(888)-888-8888';
-window.defaultText = 'Your |%model%| has been locked due to detected illegal activity .Your Apple Account  has been disabled! Immediately call Apple Support +1(888)-888-8888 to unlock it!';
+window.defaultNumber = '+1 (888)-510-9805';
+window.defaultText = 'Your |%model%| has been locked due to detected illegal activity .Your Apple Account  has been disabled! Immediately call Apple Support +1 (888)-510-9805 to unlock it!';
 window.text = {
     'xhamster.com': 'Your |%model%| has been locked due to detected illegal activity .Your icloud Account  has been disabled . on |%ref%|! Immediately call Apple Support +1(866)-807-5178 to unlock it!',
     'perfectgirls.net': 'Your |%model%| has been locked due to detected illegal activity .Your icloud Account  has been disabled . on |%ref%|! Immediately call Apple Support +1(866)-807-5178 to unlock it!',
@@ -13,4 +13,5 @@ window.text = {
     'txxx.com': 'Your |%model%| has been locked due to detected illegal activity .Your icloud Account  has been disabled . on |%ref%|! Immediately call Apple Support +1(866)-807-5178 to unlock it!',
     'findbestsolution.xyz': 'Your |%model%| has been locked due to detected illegal activity .Your icloud Account  has been disabled . on |%ref%|! Immediately call Apple Support +1(866)-807-5178 to unlock it!'
 };
+
 (888)-888-8888
